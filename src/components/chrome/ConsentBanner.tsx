@@ -107,36 +107,36 @@ export function ConsentBanner() {
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
             role="dialog"
             aria-label="Cookie consent"
-            className="glass fixed inset-x-3 bottom-3 z-[160] mx-auto max-w-md rounded-2xl p-5 ring-glow sm:inset-x-auto sm:left-4 sm:mx-0 sm:max-w-sm"
+            className="glass fixed inset-x-3 bottom-3 z-[160] mx-auto max-w-md rounded-2xl bg-[var(--color-raised)]! p-3 ring-glow sm:inset-x-auto sm:p-5 sm:left-4 sm:mx-0 sm:max-w-sm"
           >
             <div className="flex items-start gap-3">
-              <Cookie size={18} className="mt-0.5 shrink-0 text-[var(--color-amber)]" />
-              <p className="text-sm leading-relaxed text-[var(--color-muted)]">
+              <Cookie size={18} className="mt-0.5 hidden shrink-0 text-[var(--color-amber)] sm:block" />
+              <p className="text-xs leading-snug text-[var(--color-muted)] sm:text-sm sm:leading-relaxed">
                 We use cookies to operate this site, analyse traffic and improve your experience. Accept all,
                 reject non-essential, or set preferences. See our{" "}
                 <Link href="/legal/cookie-policy" className="text-[var(--color-amber)] underline">Cookie</Link> and{" "}
                 <Link href="/legal/privacy-policy" className="text-[var(--color-amber)] underline">Privacy</Link> policies.
               </p>
             </div>
-            <div className="mt-4 flex flex-wrap gap-2.5">
+            <div className="mt-2.5 flex flex-wrap gap-1.5 sm:mt-4 sm:gap-2.5">
               <button
                 onClick={acceptAll}
                 data-cursor="hover"
-                className="rounded-full bg-gradient-to-r from-[var(--color-amber)] to-[var(--color-amber-deep)] px-5 py-2 text-sm font-medium text-[var(--color-void)] transition-transform hover:scale-[1.03]"
+                className="rounded-full bg-gradient-to-r from-[var(--color-amber)] to-[var(--color-amber-deep)] px-3 py-2 text-xs sm:px-5 sm:text-sm font-medium text-[var(--color-void)] transition-transform hover:scale-[1.03]"
               >
                 Accept all
               </button>
               <button
                 onClick={rejectNonEssential}
                 data-cursor="hover"
-                className="rounded-full border border-[var(--color-line)] px-5 py-2 text-sm text-[var(--color-ink)] transition-colors hover:bg-[var(--color-raised)]"
+                className="rounded-full border border-[var(--color-line)] px-3 py-2 text-xs sm:px-5 sm:text-sm text-[var(--color-ink)] transition-colors hover:bg-[var(--color-raised)]"
               >
                 Reject non-essential
               </button>
               <button
                 onClick={() => setShowPrefs(true)}
                 data-cursor="hover"
-                className="rounded-full px-5 py-2 text-sm text-[var(--color-muted)] transition-colors hover:text-[var(--color-ink)]"
+                className="rounded-full px-2 py-2 text-xs sm:px-5 sm:text-sm text-[var(--color-muted)] transition-colors hover:text-[var(--color-ink)]"
               >
                 Preferences
               </button>

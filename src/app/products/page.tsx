@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Products — Plant & Manufacturing",
   alternates: { canonical: "/products" },
   description:
-    "Nine pyrolysis & bitumen plants YUGA takes from DPR to commercial production — plastic-to-fuel, tyre/rubber-to-oil, bio-bitumen, PMB, CRMB, decanter, emulsion, micro-surfacing and blown bitumen.",
+    "Nine pyrolysis & bitumen plants YUGA takes from DPR to commercial production — plastic-to-fuel, tyre-to-oil, bio-bitumen, PMB, CRMB, emulsion and more.",
 };
 
 export default function ProductsPage() {

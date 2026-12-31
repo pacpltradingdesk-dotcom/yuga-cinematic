@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title: "About",
   alternates: { canonical: "/about" },
   description:
-    "PPS Anantams Corporation (PACPL) - India's full-service pyrolysis & bitumen plant PMC, founded by 25-year industry veteran and BSE-listed entrepreneur Prince Pratap Shah.",
+    "PPS Anantams Corporation (PACPL) - full-service pyrolysis & bitumen plant PMC, founded by 25-year industry veteran Prince Pratap Shah.",
 };
 
 export default function AboutPage() {

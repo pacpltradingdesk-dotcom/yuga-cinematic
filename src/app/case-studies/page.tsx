@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "Case Studies",
   alternates: { canonical: "/case-studies" },
   description:
-    "YUGA PMC engagements - bio-bitumen plants, pyrolysis DPRs, LPG/PESO licensing, SEZ export projects, subsidy structuring and VC-to-IPO advisory. Client identities kept confidential.",
+    "YUGA PMC engagements - bio-bitumen plants, pyrolysis DPRs, LPG/PESO licensing, SEZ export projects, subsidy structuring and VC-to-IPO advisory.",
 };
 
 const metrics: { v: number; s: string; l: string; p?: string; d?: number }[] = [

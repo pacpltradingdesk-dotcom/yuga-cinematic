@@ -174,7 +174,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pa
           { id: "cost", label: "Cost & ROI" },
           { id: "licences", label: "Licences" },
           { id: "docs", label: "Documents" },
-          { id: "gallery", label: "Gallery" },
+          ...(imagery?.strip.length ? [{ id: "gallery", label: "Gallery" }] : []),
           { id: "faq", label: "FAQ" },
         ]}
       />
