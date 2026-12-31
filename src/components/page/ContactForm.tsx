@@ -127,20 +127,20 @@ export function ContactForm() {
     <form onSubmit={submit} className="glass rounded-3xl p-7 sm:p-9">
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]">Name</label>
-          <input className={inputCls} value={form.name} onChange={(e) => set("name", e.target.value)} placeholder="Your full name" />
+          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]" htmlFor="contact-name">Name</label>
+          <input id="contact-name" className={inputCls} value={form.name} onChange={(e) => set("name", e.target.value)} placeholder="Your full name" />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]">Phone</label>
-          <input className={inputCls} value={form.phone} onChange={(e) => set("phone", e.target.value)} placeholder="+91 ..." />
+          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]" htmlFor="contact-phone">Phone</label>
+          <input id="contact-phone" className={inputCls} value={form.phone} onChange={(e) => set("phone", e.target.value)} placeholder="+91 ..." />
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]">Email</label>
-          <input className={inputCls} value={form.email} onChange={(e) => set("email", e.target.value)} placeholder="you@company.com" />
+          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]" htmlFor="contact-email">Email</label>
+          <input id="contact-email" className={inputCls} value={form.email} onChange={(e) => set("email", e.target.value)} placeholder="you@company.com" />
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]">Interested in</label>
-          <select className={inputCls} value={form.interest} onChange={(e) => set("interest", e.target.value)}>
+          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]" htmlFor="contact-interest">Interested in</label>
+          <select id="contact-interest" className={inputCls} value={form.interest} onChange={(e) => set("interest", e.target.value)}>
             {interests.map((i) => (
               <option key={i} value={i} className="bg-[var(--color-surface)]">
                 {i}
@@ -149,8 +149,9 @@ export function ContactForm() {
           </select>
         </div>
         <div className="sm:col-span-2">
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]">Message</label>
+          <label className="mb-1.5 block text-xs uppercase tracking-wider text-[var(--color-faint)]" htmlFor="contact-message">Message</label>
           <textarea
+            id="contact-message"
             className={`${inputCls} min-h-28 resize-none`}
             value={form.message}
             onChange={(e) => set("message", e.target.value)}

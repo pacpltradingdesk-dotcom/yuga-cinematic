@@ -159,6 +159,7 @@ export function ImageSwiper({ images, cardWidth = 340, cardHeight = 240, classNa
       style={
         {
           width: cardWidth + 32,
+          maxWidth: "100%",
           height: cardHeight + 48,
           touchAction: "none",
           transformStyle: "preserve-3d",
@@ -182,6 +183,7 @@ export function ImageSwiper({ images, cardWidth = 340, cardHeight = 240, classNa
               "--i": (displayIndex + 1).toString(),
               zIndex: images.length - displayIndex,
               width: cardWidth,
+              maxWidth: "calc(100% - 32px)",
               height: cardHeight,
               transform: `perspective(var(--card-perspective))
                        translateZ(calc(-1 * var(--card-z-offset) * var(--i)))

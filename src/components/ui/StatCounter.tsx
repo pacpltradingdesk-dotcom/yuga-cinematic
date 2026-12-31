@@ -21,10 +21,13 @@ export function StatCounter({
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
-  const [n, setN] = useState(0);
+  const [n, setN] = useState(value); // real value in the static HTML, so search engines don't read 0
 
   useEffect(() => {
-    if (!inView) return;
+    if (!inView) {
+      setN(0);
+      return;
+    }
     let raf = 0;
     const start = performance.now();
     const loop = (now: number) => {

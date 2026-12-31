@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     absolute: "Pyrolysis Plant PMC, AI Software & Capital Markets in India | YUGA",
   },
   description:
-    "YUGA (PPS Anantams) is India's full-service PMC for pyrolysis plants — plastic-to-fuel, tyre/rubber-to-oil and bio-bitumen — plus bitumen-product plants (PMB, CRMB, emulsion), feasibility to commissioning, with AI software and seed-to-IPO funding.",
+    "YUGA is India's full-service PMC for pyrolysis and bitumen plants, from feasibility to commissioning, with AI software and seed-to-IPO funding.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Pyrolysis Plant PMC, AI Software & Capital Markets in India | YUGA",

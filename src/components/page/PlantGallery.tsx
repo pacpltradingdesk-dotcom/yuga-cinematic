@@ -23,7 +23,7 @@ export function PlantGallery({
   const imgs = plantGallery[slug];
   if (!imgs?.length) return null;
   return (
-    <section id="gallery" className="scroll-mt-28 border-t border-[var(--color-line)] py-[var(--space-section)]">
+    <section id="gallery" className="scroll-mt-28 overflow-x-clip border-t border-[var(--color-line)] py-[var(--space-section)]">
       <div className="maxw container-x">
         <SectionHeading eyebrow="Plant views" title={title} />
         {variant === "masonry" ? (

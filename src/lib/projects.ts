@@ -72,7 +72,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
       "DGFT IEC compliance", "gas import advisory India",
     ],
     metaDesc:
-      "How YUGA mapped all six approvals — PESO, parallel-marketeer rating, MoPNG, GST, AD code, FC-GPR — and delivered a 10-14 week import-readiness roadmap for a foreign-owned LPG trading company.",
+      "How YUGA mapped all six approvals, from PESO to FC-GPR, into a 10-14 week import-readiness roadmap for a foreign-owned LPG trading company.",
     related: [
       { label: "Capital & advisory services", href: "/capital-market" },
       { label: "All case studies", href: "/case-studies" },
@@ -111,7 +111,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
       "waste to value investment proposal", "bio bitumen pyrolysis IRR", "green plant investor proposal India",
     ],
     metaDesc:
-      "A ₹10 Cr combined bio-bitumen + plastic-to-fuel plant in Odisha — 20-section investor proposal, 31.4% modelled IRR, ₹24.2 Cr Year-2 revenue, 3.1-year payback. YUGA case file.",
+      "A ₹10 Cr combined bio-bitumen + plastic-to-fuel plant in Odisha — investor proposal, 31.4% modelled IRR, 3.1-year payback. YUGA case file.",
     related: [
       { label: "Bio-bitumen plant", href: "/products/bio-bitumen" },
       { label: "Plastic-to-fuel plant", href: "/products/plastic-to-fuel" },
@@ -150,7 +150,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
       "SEZ manufacturing project report", "export oriented unit consultant", "asphalt shingle manufacturing India",
     ],
     metaDesc:
-      "Ten-module, 24-section EOU DPR for an asphalt shingle export plant in Kandla SEZ — ₹10.8 Cr capex, 38-45% modelled IRR, global export feasibility matrix. YUGA case file.",
+      "EOU DPR for an asphalt shingle export plant in Kandla SEZ — ₹10.8 Cr capex, 38-45% modelled IRR, global export feasibility matrix. YUGA case file.",
     related: [
       { label: "Asphalt shingle plant", href: "/products/asphalt-shingle" },
       { label: "Industrial consulting", href: "/industrial-consulting" },
@@ -228,7 +228,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
       "roadmap to IPO", "venture capital proposal", "fundraising documents startup",
     ],
     metaDesc:
-      "Fundraising readiness for a healthcare venture — valuation workbook, strategic proposal and a financial roadmap from VC round to IPO. YUGA capital advisory case file.",
+      "Fundraising readiness for a healthcare venture — valuation workbook, strategic proposal and a roadmap from VC round to IPO. YUGA case file.",
     related: [
       { label: "Capital market services", href: "/capital-market" },
       { label: "IPO readiness tool", href: "/capital-market#tools" },
